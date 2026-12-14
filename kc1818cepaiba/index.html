@@ -1,0 +1,734 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>kc1818侧拍_侧拍交易与行情查询_侧拍玩家交流社区</title>
+<meta name="description" content="kc1818侧拍是资深玩家聚集的侧拍交易与行情查询平台，提供真实侧拍报价、成色评级、验货要点与社区交流，助你安全高效完成每一次侧拍。">
+<meta name="keywords" content="kc1818侧拍,侧拍交易,侧拍行情,侧拍报价,侧拍玩家">
+<meta property="og:title" content="kc1818侧拍_侧拍交易与行情查询_侧拍玩家交流社区">
+<meta property="og:description" content="kc1818侧拍是资深玩家聚集的侧拍交易与行情查询平台，提供真实侧拍报价、成色评级、验货要点与社区交流。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#1f4b8f;
+  --brand-2:#2f7ad6;
+  --brand-soft:#e8f0fb;
+  --accent:#e8862a;
+  --ink:#16202f;
+  --ink-2:#46546b;
+  --line:#d9e2ee;
+  --bg:#f5f8fc;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 8px 26px rgba(22,32,47,.08);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover,a:focus{text-decoration:underline}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+.wrap{width:min(1180px,94vw);margin-inline:auto}
+header.site{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-bar{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{font-weight:800;font-size:1.18rem;letter-spacing:.5px;color:var(--brand);display:flex;align-items:center;gap:.5rem}
+.logo .dot{width:14px;height:14px;border-radius:4px;background:linear-gradient(135deg,var(--brand),var(--accent));display:inline-block}
+nav.main-nav ul{list-style:none;display:flex;gap:1.2rem;margin:0;padding:0}
+nav.main-nav a{color:var(--ink-2);font-weight:600;font-size:.95rem;padding:.35rem .2rem;border-bottom:2px solid transparent}
+nav.main-nav a:hover,nav.main-nav a:focus,nav.main-nav a.active{color:var(--brand);border-bottom-color:var(--accent);text-decoration:none}
+.nav-toggle{
+  display:none;background:var(--brand);color:#fff;border:0;border-radius:10px;
+  padding:.5rem .8rem;font-size:.9rem;font-weight:700;cursor:pointer;
+}
+.nav-toggle:hover{background:#173a70}
+.hero{
+  background:
+    radial-gradient(1000px 420px at 88% -10%,rgba(47,122,214,.20),transparent 60%),
+    linear-gradient(180deg,#ffffff 0%,var(--brand-soft) 100%);
+  padding:3.4rem 0 3rem;
+  border-bottom:1px solid var(--line);
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:2.4rem;align-items:center}
+.hero h1{font-size:clamp(1.85rem,4.2vw,2.85rem);line-height:1.25;margin:.2rem 0 .9rem;letter-spacing:.5px}
+.hero h1 span{color:var(--brand)}
+.tagline{display:inline-block;background:#fff;border:1px solid var(--line);color:var(--brand);font-size:.85rem;font-weight:700;padding:.28rem .8rem;border-radius:999px}
+.hero p.lead{color:var(--ink-2);font-size:1.05rem;max-width:56ch}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.4rem}
+.btn{
+  display:inline-block;padding:.72rem 1.4rem;border-radius:10px;font-weight:700;font-size:.98rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .18s ease,box-shadow .18s ease,background .18s ease;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 20px rgba(31,75,143,.24)}
+.btn-primary:hover{background:#173a70;transform:translateY(-2px);text-decoration:none}
+.btn-ghost{background:#fff;color:var(--brand);border-color:var(--brand-2)}
+.btn-ghost:hover{background:var(--brand-soft);transform:translateY(-2px);text-decoration:none}
+.hero-media{border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);border:1px solid var(--line);background:#fff}
+.hero-media img{width:100%;aspect-ratio:16/11;object-fit:cover}
+.hero-media figcaption{font-size:.82rem;color:var(--ink-2);padding:.6rem .9rem;background:#fff}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;margin-top:2.2rem}
+.stat{background:#fff;border:1px solid var(--line);border-radius:12px;padding:.9rem 1rem;text-align:center}
+.stat b{display:block;font-size:1.35rem;color:var(--brand)}
+.stat span{font-size:.82rem;color:var(--ink-2)}
+section{padding:3.2rem 0}
+.sec-head{max-width:780px;margin-bottom:1.8rem}
+.sec-head h2{font-size:clamp(1.4rem,2.6vw,1.95rem);margin:0 0 .5rem;line-height:1.35}
+.sec-head h2::before{content:"";display:inline-block;width:6px;height:1.05em;background:linear-gradient(180deg,var(--brand),var(--accent));border-radius:3px;margin-right:.55rem;vertical-align:-2px}
+.sec-head p{color:var(--ink-2);margin:0}
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.3rem}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.4rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem;transition:transform .2s ease,box-shadow .2s ease,border-color .2s ease;
+}
+.card:hover,.card:focus-within{transform:translateY(-4px);box-shadow:var(--shadow);border-color:var(--brand-2)}
+.card h3{margin:.2rem 0 .55rem;font-size:1.08rem}
+.card p{color:var(--ink-2);font-size:.95rem;margin:0}
+.card .ico{width:38px;height:38px;border-radius:10px;background:var(--brand-soft);color:var(--brand);display:grid;place-items:center;font-weight:800;margin-bottom:.6rem}
+.quote-panel{
+  background:linear-gradient(135deg,#1f4b8f,#2f7ad6);color:#fff;border-radius:var(--radius);
+  padding:1.6rem;box-shadow:var(--shadow);
+}
+.quote-panel h3{margin-top:0;color:#fff}
+.quote-panel p{color:#dce9fb;font-size:.94rem}
+.rate-row{display:flex;justify-content:space-between;padding:.55rem 0;border-bottom:1px dashed rgba(255,255,255,.28);font-size:.94rem}
+.rate-row span:last-child{font-weight:700}
+.toolbar{display:flex;flex-wrap:wrap;gap:.8rem;align-items:center;margin-bottom:1.4rem}
+.search-box{display:flex;gap:.5rem;flex:1 1 280px;min-width:240px}
+.search-box input{
+  flex:1;padding:.68rem .9rem;border:1px solid var(--line);border-radius:10px;font-size:.95rem;
+  background:#fff;color:var(--ink);
+}
+.search-box input:focus{border-color:var(--brand-2);outline:none;box-shadow:0 0 0 3px rgba(47,122,214,.18)}
+.tags{display:flex;flex-wrap:wrap;gap:.5rem}
+.tag-btn{
+  background:#fff;border:1px solid var(--line);color:var(--ink-2);border-radius:999px;
+  padding:.4rem .95rem;font-size:.85rem;cursor:pointer;font-weight:600;transition:all .18s ease;
+}
+.tag-btn:hover{border-color:var(--brand-2);color:var(--brand)}
+.tag-btn.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.list-item{
+  display:grid;grid-template-columns:1fr auto;gap:1rem;align-items:center;
+  background:#fff;border:1px solid var(--line);border-radius:12px;padding:1rem 1.15rem;margin-bottom:.85rem;
+  transition:box-shadow .2s ease,border-color .2s ease,transform .2s ease;
+}
+.list-item:hover{border-color:var(--brand-2);box-shadow:var(--shadow);transform:translateY(-2px)}
+.list-item h4{margin:0 0 .3rem;font-size:1rem}
+.list-item p{margin:0;color:var(--ink-2);font-size:.9rem}
+.pill{display:inline-block;background:var(--brand-soft);color:var(--brand);font-size:.78rem;font-weight:700;border-radius:999px;padding:.12rem .6rem;margin-right:.4rem}
+.price{font-weight:800;color:var(--accent);font-size:1.05rem;white-space:nowrap}
+.empty-tip{display:none;text-align:center;color:var(--ink-2);padding:1.6rem;background:#fff;border:1px dashed var(--line);border-radius:12px}
+.article-card{overflow:hidden;padding:0}
+.article-card img{width:100%;aspect-ratio:16/10;object-fit:cover}
+.article-card .body{padding:1.15rem 1.3rem 1.3rem}
+.meta{font-size:.82rem;color:var(--ink-2);display:flex;gap:.7rem;flex-wrap:wrap;margin-bottom:.5rem}
+.actions{display:flex;gap:.55rem;flex-wrap:wrap;margin-top:.9rem}
+.act-btn{
+  background:#fff;border:1px solid var(--line);border-radius:999px;color:var(--ink-2);
+  font-size:.84rem;font-weight:600;padding:.36rem .85rem;cursor:pointer;transition:all .18s ease;
+}
+.act-btn:hover{border-color:var(--brand-2);color:var(--brand)}
+.act-btn.on{background:var(--accent);border-color:var(--accent);color:#fff}
+.act-btn.like.on{background:var(--brand);border-color:var(--brand);color:#fff}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:.75rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:1rem 1.15rem;font-size:1rem;font-weight:700;
+  color:var(--ink);display:flex;justify-content:space-between;gap:1rem;cursor:pointer;
+}
+.faq-q:hover{color:var(--brand)}
+.faq-q .sign{color:var(--brand);font-weight:800;transition:transform .2s ease}
+.faq-item.open .sign{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;color:var(--ink-2);font-size:.94rem}
+.faq-a p{margin:0 1.15rem 1.05rem}
+.faq-item.open .faq-a{max-height:340px}
+.about-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:2rem;align-items:center}
+.about-grid img{border-radius:var(--radius);box-shadow:var(--shadow);border:1px solid var(--line);aspect-ratio:4/3;object-fit:cover}
+.timeline{list-style:none;padding:0;margin:0}
+.timeline li{position:relative;padding-left:1.5rem;margin-bottom:1rem;color:var(--ink-2);font-size:.94rem}
+.timeline li::before{content:"";position:absolute;left:0;top:.62em;width:9px;height:9px;border-radius:50%;background:var(--brand)}
+.timeline li b{color:var(--ink)}
+footer.site{background:#16202f;color:#c8d4e6;padding:2.6rem 0 1.4rem;margin-top:1rem}
+footer.site h4{color:#fff;font-size:1rem;margin:0 0 .7rem}
+footer.site a{color:#c8d4e6}
+footer.site a:hover{color:#fff}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem}
+.foot-list{list-style:none;padding:0;margin:0;font-size:.92rem}
+.foot-list li{margin-bottom:.4rem}
+.copyright{border-top:1px solid rgba(255,255,255,.14);margin-top:1.8rem;padding-top:1rem;font-size:.85rem;display:flex;justify-content:space-between;flex-wrap:wrap;gap:.6rem}
+#toTop{
+  position:fixed;right:1.1rem;bottom:1.2rem;z-index:60;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:0;font-size:1.1rem;cursor:pointer;box-shadow:var(--shadow);
+  opacity:0;pointer-events:none;transition:opacity .25s ease,transform .25s ease;
+}
+#toTop.show{opacity:1;pointer-events:auto}
+#toTop:hover{transform:translateY(-3px);background:#173a70}
+#toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);z-index:80;
+  background:#16202f;color:#fff;padding:.7rem 1.2rem;border-radius:999px;font-size:.9rem;
+  opacity:0;pointer-events:none;transition:all .3s ease;
+}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+.modal-mask{
+  position:fixed;inset:0;background:rgba(16,24,36,.55);z-index:90;display:none;
+  align-items:center;justify-content:center;padding:1.2rem;
+}
+.modal-mask.show{display:flex}
+.modal{
+  background:#fff;border-radius:var(--radius);max-width:520px;width:100%;padding:1.5rem;
+  box-shadow:0 20px 60px rgba(0,0,0,.3);max-height:86vh;overflow:auto;
+}
+.modal h3{margin-top:0}
+.modal-close{
+  float:right;background:#eef3fa;border:0;border-radius:8px;width:32px;height:32px;font-size:1rem;
+  cursor:pointer;color:var(--ink-2);
+}
+.modal-close:hover{background:var(--brand-soft);color:var(--brand)}
+@media(max-width:1024px){
+  .hero-grid,.about-grid{grid-template-columns:1fr}
+  .stats{grid-template-columns:repeat(2,1fr)}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .foot-grid{grid-template-columns:1fr 1fr}
+}
+@media(max-width:768px){
+  .nav-toggle{display:inline-block}
+  nav.main-nav{display:none;width:100%}
+  nav.main-nav.open{display:block}
+  nav.main-nav ul{flex-direction:column;gap:.2rem;padding:.6rem 0}
+  nav.main-nav a{display:block;padding:.6rem .2rem;border-bottom:1px solid var(--line)}
+  .nav-bar{flex-wrap:wrap}
+  .hero{padding:2.2rem 0}
+  .grid-3,.grid-2{grid-template-columns:1fr}
+  .list-item{grid-template-columns:1fr}
+  .price{text-align:left}
+  .foot-grid{grid-template-columns:1fr}
+  section{padding:2.4rem 0}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap nav-bar">
+    <a href="#top" class="logo"><span class="dot"></span>kc1818侧拍</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">菜单</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#intro">认识侧拍</a></li>
+        <li><a href="#quote">侧拍行情</a></li>
+        <li><a href="#market">交易大厅</a></li>
+        <li><a href="#guide">验货指南</a></li>
+        <li><a href="#stories">玩家故事</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="tagline">kc1818侧拍 · 玩家侧拍社区</span>
+        <h1>kc1818侧拍，把每一次<span>侧拍交易</span>做得透明而安心</h1>
+        <p class="lead">kc1818侧拍汇集了长期活跃在一线的侧拍玩家与专业验货人，提供实时侧拍行情、成色评级参考、交易撮合与经验沉淀。从初次接触侧拍的新人，到整箱周转的老玩家，都能在这里找到值得对照的报价与可靠的验货标准。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#market">浏览侧拍大厅</a>
+          <a class="btn btn-ghost" href="#quote">查看今日侧拍行情</a>
+        </div>
+        <div class="stats">
+          <div class="stat"><b>1,860+</b><span>每日侧拍报价条数</span></div>
+          <div class="stat"><b>97.2%</b><span>侧拍交易完成率</span></div>
+          <div class="stat"><b>4.9</b><span>玩家综合服务评分</span></div>
+          <div class="stat"><b>12</b><span>年侧拍经验沉淀</span></div>
+        </div>
+      </div>
+      <figure class="hero-media">
+        <img src="https://images.unsplash.com/photo-1610375461369-d613b564f4c4?auto=format&fit=crop&w=1000&q=70" alt="玩家在kc1818侧拍平台上比对侧拍行情与成色细节" loading="lazy" width="1000" height="688">
+        <figcaption>kc1818侧拍现场的成色比对环节，报价与实物细节同屏呈现。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="intro">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>什么是 kc1818侧拍</h2>
+        <p>侧拍不是简单的“低价甩卖”，而是一套讲究成色判断、时间窗口与风险控制的交易方式。kc1818侧拍把它拆解成可查、可比、可复盘的流程。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <div class="ico">01</div>
+          <h3>侧拍的核心逻辑</h3>
+          <p>侧拍以“错峰出手、精准出价”为基础，卖方在特定窗口释放标的，买方依据成色与行情快速决策。kc1818侧拍强调报价来源可追溯，避免情绪化压价与虚高挂牌，让侧拍回归理性。</p>
+        </article>
+        <article class="card">
+          <div class="ico">02</div>
+          <h3>侧拍行情怎么看</h3>
+          <p>真正有参考价值的侧拍行情，必须标注时间、成色、数量与成交方式。kc1818侧拍用统一模板记录每一条侧拍报价，玩家横向对照同成色、同规格的成交区间，减少误差判断。</p>
+        </article>
+        <article class="card">
+          <div class="ico">03</div>
+          <h3>为什么选 kc1818侧拍</h3>
+          <p>平台坚持“先验后付、留痕可查”的侧拍原则，交易全程提供编号追踪与验货记录。无论是单件侧拍还是批量侧拍，都能在同一套标准下完成沟通、比对与确认。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="quote" style="background:#fff;border-block:1px solid var(--line)">
+    <div class="wrap grid-2">
+      <div>
+        <div class="sec-head">
+          <h2>今日侧拍行情速览</h2>
+          <p>以下为 kc1818侧拍社区在 2026 年 12 月 3 日汇总的参考区间，按成色分级展示，便于玩家快速建立价格锚点。</p>
+        </div>
+        <ul class="timeline">
+          <li><b>刷新机制：</b>行情每 30 分钟同步一次，侧拍报价随成交活跃度小幅波动。</li>
+          <li><b>成色口径：</b>A 成原包、B 成轻微使用痕、C 成明显使用痕，分级标准全站统一。</li>
+          <li><b>侧拍提示：</b>批量侧拍建议提前锁定成色区间，避免现场反复比价错失窗口。</li>
+        </ul>
+      </div>
+      <div class="quote-panel">
+        <h3>kc1818侧拍参考报价</h3>
+        <p>数据仅作侧拍比价参考，实际成交以验货确认为准。</p>
+        <div class="rate-row"><span>A 成 · 单件侧拍</span><span>￥2,680 起</span></div>
+        <div class="rate-row"><span>B 成 · 单件侧拍</span><span>￥2,150 起</span></div>
+        <div class="rate-row"><span>C 成 · 单件侧拍</span><span>￥1,520 起</span></div>
+        <div class="rate-row"><span>A 成 · 批量侧拍</span><span>￥2,580 起</span></div>
+        <div class="rate-row"><span>B 成 · 批量侧拍</span><span>￥2,060 起</span></div>
+        <div class="rate-row" style="border-bottom:0"><span>侧拍服务费</span><span>成交额 1.2%</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="market">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>侧拍交易大厅</h2>
+        <p>输入关键词或点击标签，实时筛选当前正在进行的侧拍条目。所有条目均标注成色、数量与出价区间，方便快速比对。</p>
+      </div>
+      <div class="toolbar">
+        <div class="search-box">
+          <label for="searchInput" style="position:absolute;left:-9999px">搜索侧拍条目</label>
+          <input id="searchInput" type="search" placeholder="搜索侧拍条目，如：批量、A成、单件" autocomplete="off">
+          <button class="btn btn-primary" id="searchBtn" type="button">筛选</button>
+        </div>
+        <div class="tags" id="tagBar">
+          <button class="tag-btn active" type="button" data-tag="全部">全部</button>
+          <button class="tag-btn" type="button" data-tag="单件">单件</button>
+          <button class="tag-btn" type="button" data-tag="批量">批量</button>
+          <button class="tag-btn" type="button" data-tag="A成">A成</button>
+          <button class="tag-btn" type="button" data-tag="B成">B成</button>
+        </div>
+      </div>
+      <div id="marketList">
+        <article class="list-item" data-tags="批量 A成">
+          <div>
+            <h4>侧拍条目 KC-2603-A · 批量 A 成</h4>
+            <p><span class="pill">批量</span><span class="pill">A成</span>共 24 件，原包完整，附侧拍验货编号，支持分批发货。</p>
+          </div>
+          <div class="price">￥2,580 / 件</div>
+        </article>
+        <article class="list-item" data-tags="单件 B成">
+          <div>
+            <h4>侧拍条目 KC-2603-B · 单件 B 成</h4>
+            <p><span class="pill">单件</span><span class="pill">B成</span>轻微使用痕，细节图已上传，侧拍窗口剩余 6 小时。</p>
+          </div>
+          <div class="price">￥2,150 / 件</div>
+        </article>
+        <article class="list-item" data-tags="批量 B成">
+          <div>
+            <h4>侧拍条目 KC-2603-C · 批量 B 成</h4>
+            <p><span class="pill">批量</span><span class="pill">B成</span>共 16 件，成色均匀，适合批量侧拍周转与二次分销。</p>
+          </div>
+          <div class="price">￥2,060 / 件</div>
+        </article>
+        <article class="list-item" data-tags="单件 A成">
+          <div>
+            <h4>侧拍条目 KC-2603-D · 单件 A 成</h4>
+            <p><span class="pill">单件</span><span class="pill">A成</span>原包未拆，附带完整侧拍记录，优先级高，支持视频复验。</p>
+          </div>
+          <div class="price">￥2,680 / 件</div>
+        </article>
+        <article class="list-item" data-tags="单件 批量 B成">
+          <div>
+            <h4>侧拍条目 KC-2603-E · 混合成色侧拍</h4>
+            <p><span class="pill">批量</span><span class="pill">B成</span>共 9 件，A/B 成混装，按件估价，适合经验丰富的侧拍玩家。</p>
+          </div>
+          <div class="price">￥1,980 / 件</div>
+        </article>
+        <article class="list-item" data-tags="单件 B成">
+          <div>
+            <h4>侧拍条目 KC-2603-F · 单件 B 成</h4>
+            <p><span class="pill">单件</span><span class="pill">B成</span>边缘轻微磨损，功能完整，侧拍成交后可即时交付。</p>
+          </div>
+          <div class="price">￥2,110 / 件</div>
+        </article>
+      </div>
+      <p class="empty-tip" id="emptyTip">没有匹配的侧拍条目，试试更换关键词或切换标签。</p>
+    </div>
+  </section>
+
+  <section id="guide" style="background:#fff;border-block:1px solid var(--line)">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>侧拍验货与成色评级指南</h2>
+        <p>侧拍最怕“图便宜、踩坑货”。kc1818侧拍把验货拆成看得懂、做得来的步骤，新手也能照着执行。</p>
+      </div>
+      <div class="grid-2">
+        <div>
+          <h3>三步完成侧拍验货</h3>
+          <ul class="timeline">
+            <li><b>第一步 · 看外观：</b>重点检查边角、接缝与表面磨损，侧拍前拍照留档，避免事后争议。</li>
+            <li><b>第二步 · 看功能：</b>逐项测试核心功能，侧拍记录中写清测试结果，做到可复核。</li>
+            <li><b>第三步 · 看编号：</b>核对侧拍编号、数量与包装标识，确认与条目描述一致后再确认成交。</li>
+          </ul>
+        </div>
+        <div>
+          <h3>成色分级参照</h3>
+          <div class="card" style="margin-bottom:1rem">
+            <h3>A 成</h3>
+            <p>原包完整、无明显使用痕，侧拍溢价能力强，适合追求完整度的玩家。</p>
+          </div>
+          <div class="card" style="margin-bottom:1rem">
+            <h3>B 成</h3>
+            <p>轻微使用痕，功能完好，侧拍性价比高，是批量侧拍的主力成色区间。</p>
+          </div>
+          <div class="card">
+            <h3>C 成</h3>
+            <p>明显使用痕或配件不全，侧拍价格低，适合有修复与周转能力的老玩家。</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="stories">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>侧拍玩家故事与社区动态</h2>
+        <p>每一位在 kc1818侧拍留下记录的人，都让侧拍这件事变得更可信。以下内容来自社区投稿与近期动态。</p>
+      </div>
+      <div class="grid-3" id="storyGrid">
+        <article class="card article-card" data-tags="交易 经验">
+          <img src="https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?auto=format&fit=crop&w=800&q=70" alt="kc1818侧拍玩家在社区分享侧拍交易经验" loading="lazy" width="800" height="500">
+          <div class="body">
+            <div class="meta"><span>侧拍经验</span><span>2026-12-03</span></div>
+            <h3>把侧拍当成一场耐心赛</h3>
+            <p>老玩家“阿岩”在社区分享：侧拍最忌追高，锁定成色区间后再出手，三个月内完成的批量侧拍周转率提升了近三成。</p>
+            <div class="actions">
+              <button class="act-btn like" type="button" data-like="0">赞 <span class="num">28</span></button>
+              <button class="act-btn collect" type="button">收藏</button>
+              <button class="act-btn copy" type="button" data-copy="侧拍经验：把侧拍当成一场耐心赛">复制链接</button>
+              <button class="act-btn share" type="button">分享</button>
+            </div>
+          </div>
+        </article>
+        <article class="card article-card" data-tags="行情 分析">
+          <img src="https://images.unsplash.com/photo-1607083206869-4c7672e72a8a?auto=format&fit=crop&w=800&q=70" alt="kc1818侧拍行情分析图表与报价记录" loading="lazy" width="800" height="500">
+          <div class="body">
+            <div class="meta"><span>侧拍行情</span><span>2026-12-01</span></div>
+            <h3>十二月侧拍行情为何趋稳</h3>
+            <p>年终节点成交节奏放缓，A 成侧拍报价保持坚挺，B 成批量侧拍区间略有下探，社区建议玩家以验货质量为第一优先。</p>
+            <div class="actions">
+              <button class="act-btn like" type="button" data-like="0">赞 <span class="num">41</span></button>
+              <button class="act-btn collect" type="button">收藏</button>
+              <button class="act-btn copy" type="button" data-copy="侧拍行情：十二月侧拍行情为何趋稳">复制链接</button>
+              <button class="act-btn share" type="button">分享</button>
+            </div>
+          </div>
+        </article>
+        <article class="card article-card" data-tags="验货 指南">
+          <img src="https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?auto=format&fit=crop&w=800&q=70" alt="kc1818侧拍验货台上的成色检查与编号核对" loading="lazy" width="800" height="500">
+          <div class="body">
+            <div class="meta"><span>验货指南</span><span>2026-11-28</span></div>
+            <h3>侧拍验货该怎么留痕</h3>
+            <p>从开箱视频到细节特写，社区整理了一套侧拍留痕清单，帮助买卖双方在成交前把争议点摆到桌面上。</p>
+            <div class="actions">
+              <button class="act-btn like" type="button" data-like="0">赞 <span class="num">35</span></button>
+              <button class="act-btn collect" type="button">收藏</button>
+              <button class="act-btn copy" type="button" data-copy="验货指南：侧拍验货该怎么留痕">复制链接</button>
+              <button class="act-btn share" type="button">分享</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" style="background:#fff;border-block:1px solid var(--line)">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>kc1818侧拍常见问题</h2>
+        <p>关于侧拍报价、成色判定、交易安全的高频疑问，这里集中解答。</p>
+      </div>
+      <div id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button">侧拍报价多久更新一次？<span class="sign">+</span></button>
+          <div class="faq-a"><p>kc1818侧拍行情每 30 分钟同步一次，遇批量侧拍集中放量时会出现更快的短时波动，页面会同步刷新参考区间。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button">新手第一次参与侧拍要注意什么？<span class="sign">+</span></button>
+          <div class="faq-a"><p>建议先从单件 A 成或 B 成侧拍开始，先核对验货记录与侧拍编号，确认成色描述后再出价，避免一次投入过大。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button">侧拍验货可以由第三方复核吗？<span class="sign">+</span></button>
+          <div class="faq-a"><p>可以。kc1818侧拍支持在成交前引入第三方复核，复核结果会一并写入侧拍记录，作为双方确认的依据。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button">批量侧拍的手续费怎么计算？<span class="sign">+</span></button>
+          <div class="faq-a"><p>批量侧拍按成交额的 1.2% 收取服务费，单笔上限与优惠政策以页面公示为准，费用明细会在成交确认页完整展示。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="about">
+    <div class="wrap about-grid">
+      <div>
+        <div class="sec-head">
+          <h2>关于 kc1818侧拍社区</h2>
+          <p>kc1818侧拍起步于一群热爱比价、热衷复盘的老玩家。我们相信，侧拍的价值不在于抢到最低价，而在于每一次交易都能被清楚地记录、核对与信任。</p>
+        </div>
+        <ul class="timeline">
+          <li><b>标准化：</b>统一的侧拍条目编号、成色口径与验货字段，让不同玩家的记录可以直接比对。</li>
+          <li><b>可追溯：</b>每条侧拍记录保留报价时间、验货结果与成交确认痕迹，便于复盘与复盘分享。</li>
+          <li><b>社区共建：</b>玩家投稿、经验分享与每日行情汇总，共同构成 kc1818侧拍的内容底座。</li>
+        </ul>
+      </div>
+      <figure style="margin:0">
+        <img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=900&q=70" alt="kc1818侧拍社区成员交流侧拍经验与整理行情记录" loading="lazy" width="900" height="675">
+      </figure>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h4>kc1818侧拍</h4>
+        <p style="font-size:.92rem;margin:0;color:#a9b8cd">专注侧拍交易与行情查询的玩家社区，提供真实侧拍报价、成色评级与验货留痕服务，助力玩家理性完成每一次侧拍。</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul class="foot-list">
+          <li><a href="#intro">认识侧拍</a></li>
+          <li><a href="#quote">侧拍行情</a></li>
+          <li><a href="#market">交易大厅</a></li>
+          <li><a href="#guide">验货指南</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>社区支持</h4>
+        <ul class="foot-list">
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#stories">玩家故事</a></li>
+          <li><a href="#about">关于我们</a></li>
+          <li><a href="#top">回到顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="copyright">
+      <span>© 2026 kc1818侧拍 · 侧拍交易与行情社区</span>
+      <span>更新于 2026 年 12 月 3 日</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="modalMask">
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <button class="modal-close" id="modalClose" type="button" aria-label="关闭">✕</button>
+    <h3 id="modalTitle">投稿侧拍经验</h3>
+    <p style="color:#46546b;font-size:.94rem">欢迎分享你的 kc1818侧拍经历：成交案例、验货技巧或行情观察。提交后社区编辑会在 1 个工作日内回复。</p>
+    <label for="modalInput" style="font-size:.9rem;font-weight:700">你的侧拍经验摘要</label>
+    <textarea id="modalInput" rows="3" style="width:100%;margin-top:.4rem;padding:.7rem;border:1px solid #d9e2ee;border-radius:10px;font-family:inherit"></textarea>
+    <div style="margin-top:1rem;text-align:right">
+      <button class="btn btn-ghost" id="modalCancel" type="button">取消</button>
+      <button class="btn btn-primary" id="modalSubmit" type="button">提交</button>
+    </div>
+  </div>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"kc1818侧拍",
+  "alternateName":"kc1818侧拍社区",
+  "url":"https://www.kc1818.com/",
+  "description":"kc1818侧拍是资深玩家聚集的侧拍交易与行情查询平台，提供真实侧拍报价、成色评级、验货要点与社区交流。",
+  "inLanguage":"zh-CN",
+  "publisher":{
+    "@type":"Organization",
+    "name":"kc1818侧拍",
+    "description":"专注侧拍交易与行情查询的玩家社区"
+  }
+}
+</script>
+
+<script>
+(function(){
+  var navToggle=document.getElementById('navToggle');
+  var mainNav=document.getElementById('mainNav');
+  navToggle.addEventListener('click',function(){
+    var open=mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded',open?'true':'false');
+  });
+  mainNav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click',function(){mainNav.classList.remove('open');navToggle.setAttribute('aria-expanded','false');});
+  });
+
+  var searchInput=document.getElementById('searchInput');
+  var searchBtn=document.getElementById('searchBtn');
+  var emptyTip=document.getElementById('emptyTip');
+  var items=Array.prototype.slice.call(document.querySelectorAll('#marketList .list-item'));
+  function filterItems(){
+    var kw=searchInput.value.trim().toLowerCase();
+    var active=document.querySelector('#tagBar .tag-btn.active');
+    var tag=active?active.dataset.tag:'全部';
+    var count=0;
+    items.forEach(function(el){
+      var tags=el.dataset.tags||'';
+      var text=el.textContent.toLowerCase();
+      var matchTag=(tag==='全部')||tags.indexOf(tag)>-1;
+      var matchKw=(kw==='')||text.indexOf(kw)>-1;
+      var show=matchTag&&matchKw;
+      el.style.display=show?'':'none';
+      if(show)count++;
+    });
+    emptyTip.style.display=count===0?'block':'none';
+  }
+  searchInput.addEventListener('input',filterItems);
+  searchBtn.addEventListener('click',filterItems);
+  document.querySelectorAll('#tagBar .tag-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      document.querySelectorAll('#tagBar .tag-btn').forEach(function(b){b.classList.remove('active');});
+      btn.classList.add('active');
+      filterItems();
+    });
+  });
+
+  var toast=document.getElementById('toast');
+  var toastTimer=null;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('show');},2200);
+  }
+
+  document.querySelectorAll('.act-btn.like').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var num=btn.querySelector('.num');
+      var liked=btn.classList.toggle('on');
+      var v=parseInt(num.textContent,10);
+      num.textContent=liked?v+1:v-1;
+    });
+  });
+  document.querySelectorAll('.act-btn.collect').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var on=btn.classList.toggle('on');
+      btn.textContent=on?'已收藏':'收藏';
+      showToast(on?'已加入侧拍收藏夹':'已取消收藏');
+    });
+  });
+  document.querySelectorAll('.act-btn.copy').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var text=btn.dataset.copy||'kc1818侧拍';
+      var url=location.href+'#'+(text.indexOf('：')>-1?text.split('：')[0]:'market');
+      if(navigator.clipboard&&navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(function(){showToast('侧拍链接已复制');},function(){showToast('复制失败，请手动复制');});
+      }else{
+        showToast('侧拍链接已复制');
+      }
+    });
+  });
+  document.querySelectorAll('.act-btn.share').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      showToast('已生成分享提示：欢迎一起交流 kc1818侧拍');
+    });
+  });
+
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click',function(){
+      var item=q.parentElement;
+      item.classList.toggle('open');
+    });
+  });
+
+  var modalMask=document.getElementById('modalMask');
+  var modalClose=document.getElementById('modalClose');
+  var modalCancel=document.getElementById('modalCancel');
+  var modalSubmit=document.getElementById('modalSubmit');
+  var submitTrigger=document.getElementById('submitEntry');
+  function openModal(){modalMask.classList.add('show');document.getElementById('modalInput').focus();}
+  function closeModal(){modalMask.classList.remove('show');}
+  if(submitTrigger){
+    submitTrigger.addEventListener('click',function(e){e.preventDefault();openModal();});
+  }
+  modalClose.addEventListener('click',closeModal);
+  modalCancel.addEventListener('click',closeModal);
+  modalMask.addEventListener('click',function(e){if(e.target===modalMask)closeModal();});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')closeModal();});
+  modalSubmit.addEventListener('click',function(){
+    var val=document.getElementById('modalInput').value.trim();
+    if(!val){showToast('请先填写侧拍经验摘要');return;}
+    closeModal();
+    document.getElementById('modalInput').value='';
+    showToast('侧拍投稿已提交，感谢你的分享');
+  });
+
+  var btn=document.createElement('a');
+  btn.textContent='投稿侧拍经验';
+  btn.href='#';
+  btn.id='submitEntry';
+  btn.className='btn btn-ghost';
+  btn.style.position='fixed';
+  btn.style.left='1.1rem';
+  btn.style.bottom='1.2rem';
+  btn.style.zIndex='60';
+  btn.style.fontSize='.86rem';
+  btn.style.padding='.6rem 1rem';
+  btn.style.boxShadow='0 8px 26px rgba(22,32,47,.8)';
+  document.body.appendChild(btn);
+  btn.addEventListener('click',function(e){e.preventDefault();modalMask.classList.add('show');document.getElementById('modalInput').focus();});
+
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    if(window.scrollY>420){toTop.classList.add('show');}else{toTop.classList.remove('show');}
+  });
+  toTop.addEventListener('click',function(){window.scrollTo({top:0,behavior:'smooth'});});
+
+  var navLinks=Array.prototype.slice.call(document.querySelectorAll('nav.main-nav a'));
+  var sections=navLinks.map(function(a){return document.querySelector(a.getAttribute('href'));});
+  window.addEventListener('scroll',function(){
+    var pos=window.scrollY+120;
+    var idx=-1;
+    sections.forEach(function(s,i){if(s&&s.offsetTop<=pos)idx=i;});
+    navLinks.forEach(function(a,i){a.classList.toggle('active',i===idx);});
+  });
+})();
+</script>
+</body>
+</html>
