@@ -1,0 +1,732 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>久干三区三区_久干三区三区产品行情_久干三区三区在线咨询</title>
+<meta name="description" content="久干三区三区品牌官网，提供久干三区三区产品选型、价格行情、技术参数与在线咨询，专注稳定干燥方案，服务全国客户。">
+<style>
+:root{
+  --brand:#1f6f8b;
+  --brand-2:#2f9aa8;
+  --brand-deep:#0f3d4a;
+  --accent:#e8a13a;
+  --ink:#16242a;
+  --muted:#5b6b72;
+  --bg:#f4f8f9;
+  --card:#ffffff;
+  --line:#dbe6e9;
+  --radius:14px;
+  --shadow:0 8px 26px rgba(15,61,74,.09);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+button{font:inherit;cursor:pointer}
+h1,h2,h3,h4{line-height:1.3;margin:0 0 .6em}
+h1{font-size:clamp(1.9rem,4.6vw,3.1rem);letter-spacing:.5px}
+h2{font-size:clamp(1.4rem,3vw,2.1rem)}
+h3{font-size:clamp(1.05rem,2vw,1.35rem)}
+p{margin:0 0 1em}
+.wrap{width:min(1160px,92vw);margin:0 auto}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:6px}
+::selection{background:#bfe4ec;color:#0b2b34}
+
+/* Header */
+.topbar{
+  position:sticky;top:0;z-index:50;
+  background:rgba(244,248,249,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.topbar-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.15rem;color:var(--brand-deep);letter-spacing:.5px}
+.logo-mark{
+  width:38px;height:38px;border-radius:11px;flex:none;
+  background:linear-gradient(140deg,var(--brand),var(--brand-2));
+  display:grid;place-items:center;color:#fff;font-size:.86rem;font-weight:800;
+  box-shadow:0 6px 16px rgba(31,111,139,.35);
+}
+.nav-toggle{
+  display:none;border:1px solid var(--line);background:#fff;border-radius:10px;
+  padding:.45rem .7rem;color:var(--brand-deep);
+}
+.nav ul{list-style:none;display:flex;gap:.35rem;margin:0;padding:0}
+.nav a{
+  display:block;padding:.45rem .8rem;border-radius:9px;font-size:.95rem;color:var(--muted);
+  font-weight:600;transition:background .2s,color .2s;
+}
+.nav a:hover,.nav a:focus-visible{background:#e3f0f3;color:var(--brand-deep)}
+.nav a.active{color:#fff;background:var(--brand)}
+
+/* Hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(150deg,#0f3d4a 0%,#1f6f8b 52%,#2f9aa8 100%);
+  color:#eef8fa;
+  padding:clamp(2.6rem,7vw,5rem) 0 clamp(3rem,7vw,5.4rem);
+}
+.hero::after{
+  content:"";position:absolute;right:-16%;top:-30%;width:60vw;height:60vw;
+  border-radius:50%;background:radial-gradient(circle,rgba(232,161,58,.30),transparent 62%);
+  pointer-events:none;
+}
+.hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(1.5rem,4vw,3rem);align-items:center;position:relative;z-index:1}
+.hero p.lead{font-size:clamp(1rem,1.6vw,1.16rem);color:#d3e9ee;max-width:44ch}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.4rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;justify-content:center;
+  padding:.78rem 1.5rem;border-radius:999px;font-weight:700;border:1px solid transparent;
+  transition:transform .18s,box-shadow .18s,background .18s;
+}
+.btn-primary{background:var(--accent);color:#3a2405;box-shadow:0 10px 22px rgba(232,161,58,.34)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 14px 28px rgba(232,161,58,.42)}
+.btn-ghost{border-color:rgba(238,248,250,.55);color:#eef8fa}
+.btn-ghost:hover{background:rgba(238,248,250,.14)}
+.hero-card{
+  background:rgba(255,255,255,.10);border:1px solid rgba(255,255,255,.28);
+  border-radius:20px;padding:1.3rem;backdrop-filter:blur(6px);
+}
+.hero-card img{border-radius:14px;aspect-ratio:16/10;object-fit:cover;width:100%}
+.hero-card span.cap{display:block;margin-top:.75rem;font-size:.88rem;color:#cfe6ec}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin-top:2.2rem;position:relative;z-index:1}
+.stat{background:rgba(255,255,255,.09);border-radius:14px;padding:1rem;text-align:center;border:1px solid rgba(255,255,255,.18)}
+.stat b{display:block;font-size:clamp(1.3rem,2.6vw,1.85rem);color:#fff}
+.stat span{font-size:.86rem;color:#c9e3ea}
+
+/* Sections */
+section{padding:clamp(2.4rem,5.5vw,4.2rem) 0}
+.sec-head{max-width:62ch;margin-bottom:2rem}
+.sec-head h2 span{color:var(--brand)}
+.eyebrow{
+  display:inline-block;font-size:.8rem;letter-spacing:2px;text-transform:uppercase;
+  color:var(--brand);font-weight:800;margin-bottom:.5rem;
+}
+.sec-head p{color:var(--muted)}
+.alt{background:#eef5f7}
+
+/* Grid cards */
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.6rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem;box-shadow:var(--shadow);transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover{transform:translateY(-5px);box-shadow:0 16px 34px rgba(15,61,74,.14);border-color:#bcd9e0}
+.card h3{color:var(--brand-deep)}
+.card p{color:var(--muted);margin-bottom:.6rem;font-size:.97rem}
+.tag{
+  display:inline-block;font-size:.76rem;font-weight:700;padding:.24rem .62rem;border-radius:999px;
+  background:#e2f1f4;color:var(--brand-deep);margin-bottom:.7rem;
+}
+.price{font-weight:800;color:var(--brand);font-size:1.1rem}
+
+/* Filter */
+.filters{display:flex;flex-wrap:wrap;gap:.6rem;margin-bottom:1.5rem}
+.filter-btn{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.42rem 1.05rem;
+  color:var(--muted);font-weight:700;font-size:.9rem;transition:.2s;
+}
+.filter-btn:hover{border-color:var(--brand-2);color:var(--brand-deep)}
+.filter-btn.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.search-row{display:flex;gap:.6rem;margin-bottom:1.4rem;flex-wrap:wrap}
+.search-row input{
+  flex:1 1 240px;padding:.72rem 1rem;border:1px solid var(--line);border-radius:10px;
+  background:#fff;font-size:.95rem;color:var(--ink);
+}
+.search-row input:focus{border-color:var(--brand-2);outline:none;box-shadow:0 0 0 3px rgba(47,154,168,.16)}
+.empty-tip{color:var(--muted);font-size:.95rem;padding:.6rem 0}
+
+/* Media list */
+.media-item{display:grid;grid-template-columns:150px 1fr;gap:1.1rem;background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1rem;margin-bottom:1rem;transition:box-shadow .2s,transform .2s}
+.media-item:hover{box-shadow:var(--shadow);transform:translateY(-3px)}
+.media-item img{border-radius:10px;aspect-ratio:4/3;object-fit:cover}
+.media-item span.date{font-size:.82rem;color:var(--brand-2);font-weight:700}
+.media-item p{color:var(--muted);font-size:.95rem;margin-bottom:0}
+
+/* FAQ */
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:.8rem;overflow:hidden}
+.faq-q{
+  width:100%;display:flex;justify-content:space-between;align-items:center;gap:1rem;
+  background:none;border:0;padding:1.05rem 1.2rem;text-align:left;font-weight:700;color:var(--brand-deep);
+}
+.faq-q .ic{transition:transform .25s;color:var(--brand-2);font-size:1.1rem;flex:none}
+.faq-item.open .faq-q{background:#f0f8fa}
+.faq-item.open .faq-q .ic{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.2rem}
+.faq-item.open .faq-a{max-height:340px;padding-bottom:1.05rem}
+.faq-a p{color:var(--muted);margin:0;font-size:.96rem}
+
+/* CTA band */
+.cta{
+  background:linear-gradient(135deg,#133d4b,#1f6f8b);
+  color:#eaf5f8;border-radius:20px;padding:clamp(1.6rem,4vw,2.6rem);
+  display:grid;grid-template-columns:1.2fr .8fr;gap:1.6rem;align-items:center;
+}
+.cta h2{color:#fff}
+.cta p{color:#cfe6ec}
+.inline-form{display:flex;gap:.6rem;flex-wrap:wrap}
+.inline-form input{
+  flex:1 1 160px;padding:.8rem 1rem;border-radius:10px;border:1px solid rgba(255,255,255,.32);
+  background:rgba(255,255,255,.12);color:#fff;font-size:.95rem;
+}
+.inline-form input::placeholder{color:#bcd8e0}
+.form-note{font-size:.82rem;color:#a9cdd8;margin-top:.5rem}
+
+/* Footer */
+footer{background:#0d2b35;color:#a8c5cd;padding:2.8rem 0 1.6rem;margin-top:1rem}
+.foot-grid{display:grid;grid-template-columns:1.6fr 1fr 1fr 1fr;gap:1.8rem}
+footer h4{color:#e6f2f5;font-size:1rem;margin-bottom:.8rem}
+footer ul{list-style:none;padding:0;margin:0}
+footer li{margin-bottom:.45rem;font-size:.92rem}
+footer a:hover{color:#7fd0dd}
+.foot-bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:2rem;padding-top:1.1rem;font-size:.85rem;display:flex;justify-content:space-between;flex-wrap:wrap;gap:.6rem}
+
+/* Floating */
+.float-actions{position:fixed;right:clamp(.7rem,2vw,1.6rem);bottom:clamp(.7rem,2vw,1.6rem);display:flex;flex-direction:column;gap:.55rem;z-index:60}
+.fab{
+  width:46px;height:46px;border-radius:50%;border:1px solid var(--line);background:#fff;color:var(--brand-deep);
+  display:grid;place-items:center;box-shadow:var(--shadow);font-size:1.05rem;transition:.2s;
+}
+.fab:hover{background:var(--brand);color:#fff;transform:translateY(-3px)}
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:var(--brand-deep);color:#eaf5f8;padding:.7rem 1.3rem;border-radius:999px;
+  font-size:.9rem;opacity:0;pointer-events:none;transition:.3s;z-index:80;box-shadow:0 10px 26px rgba(0,0,0,.25);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* Like / favorite */
+.actions-row{display:flex;gap:.6rem;margin-top:1rem;flex-wrap:wrap}
+.pill-btn{
+  display:inline-flex;align-items:center;gap:.4rem;padding:.42rem .9rem;border-radius:999px;
+  border:1px solid var(--line);background:#fff;color:var(--muted);font-size:.88rem;font-weight:700;transition:.2s;
+}
+.pill-btn:hover{border-color:var(--brand-2);color:var(--brand-deep)}
+.pill-btn.on{background:var(--brand);border-color:var(--brand);color:#fff}
+.pill-btn.fav.on{background:var(--accent);border-color:var(--accent);color:#3a2405}
+
+/* Media queries */
+@media (max-width:1024px){
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .hero-grid{grid-template-columns:1fr}
+  .cta{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-flex;align-items:center;gap:.4rem}
+  .nav{position:absolute;left:0;right:0;top:100%;background:#f4f8f9;border-bottom:1px solid var(--line);
+       box-shadow:0 14px 26px rgba(15,61,74,.10);display:none;padding:.6rem 1rem 1rem}
+  .nav.open{display:block}
+  .nav ul{flex-direction:column;gap:.2rem}
+  .nav a{padding:.7rem .9rem}
+  .grid-3,.grid-2,.stats{grid-template-columns:1fr}
+  .stats{grid-template-columns:repeat(3,1fr);gap:.5rem}
+  .media-item{grid-template-columns:1fr}
+  .media-item img{aspect-ratio:16/9}
+  .foot-grid{grid-template-columns:1fr}
+  .topbar-inner{position:relative}
+}
+@media (max-width:480px){
+  .stats{grid-template-columns:1fr}
+  .hero-card{padding:1rem}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="wrap topbar-inner">
+    <a class="logo" href="#top">
+      <span class="logo-mark">久干</span>
+      <span>久干三区三区</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#about" class="active">品牌简介</a></li>
+        <li><a href="#products">产品矩阵</a></li>
+        <li><a href="#news">行业资讯</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#contact">联系咨询</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow" style="color:#ffd48a">专注稳定干燥 · 全国服务</span>
+        <h1>久干三区三区：稳定可靠的干燥解决方案</h1>
+        <p class="lead">久干三区三区围绕恒温、控湿与洁净三条主线，构建从选型咨询到交付运行的全流程服务体系。无论加工车间、仓储空间还是精密工艺环境，我们以可验证的参数与持续的响应能力，帮助客户把干燥这件事做稳、做久。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#products">查看产品矩阵</a>
+          <a class="btn btn-ghost" href="#contact">获取选型方案</a>
+        </div>
+        <div class="stats">
+          <div class="stat"><b id="statYears">12+</b><span>年专注干燥领域</span></div>
+          <div class="stat"><b>600+</b><span>服务客户案例</span></div>
+          <div class="stat"><b>24h</b><span>技术响应通道</span></div>
+        </div>
+      </div>
+      <div class="hero-card">
+        <img src="https://images.unsplash.com/photo-1581092160562-40aa08e78837?auto=format&fit=crop&w=900&q=70" alt="久干三区三区干燥设备在工业车间中的运行场景" loading="lazy">
+        <span class="cap">久干三区三区设备在工业干燥车间稳定运行，持续输出可控温湿度的洁净气流。</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">品牌简介</span>
+        <h2>久干三区三区：<span>把干燥做成一门可验证的工程</span></h2>
+        <p>干燥从来不是单一设备的采购，而是温湿度、风量、气流组织与运维节律之间的平衡。久干三区三区以工程化思维推进每一个项目，把参数写进方案，把结果交付到现场。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <span class="tag">研发理念</span>
+          <h3>三条主线贯穿产品设计</h3>
+          <p>恒温、控湿、洁净构成了久干三区三区产品的设计底盘。研发团队围绕换热效率、气流分布与除湿稳定性反复验证，确保长期运行下参数不漂移，避免因环境波动带来的工艺损失。</p>
+        </article>
+        <article class="card">
+          <span class="tag">工程能力</span>
+          <h3>从图纸到现场的一体化交付</h3>
+          <p>久干三区三区提供需求勘察、负荷计算、方案设计、设备选型、安装调试到运行培训的完整链路。每个节点都有对应的验收标准，让客户在项目推进中随时掌握进度与质量。</p>
+        </article>
+        <article class="card">
+          <span class="tag">服务响应</span>
+          <h3>24 小时技术响应机制</h3>
+          <p>干燥系统一旦停机，往往直接影响排产。久干三区三区建立常备件库与远程诊断通道，常见问题当日给出处理意见，复杂故障安排工程师到场，最大限度压缩停机时间。</p>
+        </article>
+      </div>
+      <div class="actions-row">
+        <button class="pill-btn like" data-id="about" type="button">👍 有用 <b>128</b></button>
+        <button class="pill-btn fav" data-id="about" type="button">☆ 收藏</button>
+        <button class="pill-btn copy" data-target="about" type="button">🔗 复制链接</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- PRODUCTS -->
+  <section id="products" class="alt">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">产品矩阵</span>
+        <h2>久干三区三区<span>产品与方案</span></h2>
+        <p>按行业场景划分，久干三区三区的产品覆盖常规工业干燥、精密环境控湿与仓储保鲜三大方向。可通过下方筛选与关键词搜索快速定位合适型号。</p>
+      </div>
+
+      <div class="search-row">
+        <input id="productSearch" type="search" placeholder="搜索型号、场景或参数，例如：除湿、洁净、仓储" aria-label="搜索久干三区三区产品">
+      </div>
+      <div class="filters" role="group" aria-label="产品分类筛选">
+        <button class="filter-btn active" data-cat="all" type="button">全部</button>
+        <button class="filter-btn" data-cat="industrial" type="button">工业干燥</button>
+        <button class="filter-btn" data-cat="clean" type="button">洁净控湿</button>
+        <button class="filter-btn" data-cat="storage" type="button">仓储保鲜</button>
+      </div>
+
+      <div class="grid-3" id="productGrid">
+        <article class="card" data-cat="industrial" data-keyword="工业干燥 恒温 车间 除湿 久干三区三区">
+          <span class="tag">工业干燥</span>
+          <h3>久干三区三区标准工业干燥机组</h3>
+          <p>面向车间与产线的常规干燥需求，采用稳定换热结构与分级风量设计，可在较宽环境温度区间内保持出风参数稳定，适合连续生产的作业节奏。</p>
+          <p class="price">参考价：面议 · 支持定制</p>
+        </article>
+        <article class="card" data-cat="clean" data-keyword="洁净 控湿 精密 恒温 久干三区三区">
+          <span class="tag">洁净控湿</span>
+          <h3>久干三区三区精密洁净控湿系统</h3>
+          <p>针对精密制造与实验环境，配置多级过滤与微调控湿模块，气流组织均匀，帮助客户把车间湿度维持在工艺允许的窄区间内。</p>
+          <p class="price">参考价：面议 · 含调试</p>
+        </article>
+        <article class="card" data-cat="storage" data-keyword="仓储 保鲜 防潮 库房 久干三区三区">
+          <span class="tag">仓储保鲜</span>
+          <h3>久干三区三区仓储防潮除湿一体机</h3>
+          <p>适用于库房、粮仓与包装材料仓储等场景，强调长期低故障运行与低维护成本，除湿过程平稳，避免局部过干或湿度反弹。</p>
+          <p class="price">参考价：面议 · 含安装</p>
+        </article>
+        <article class="card" data-cat="industrial" data-keyword="余热 回收 节能 干燥 久干三区三区">
+          <span class="tag">节能改造</span>
+          <h3>久干三区三区余热回收干燥单元</h3>
+          <p>在已有干燥系统基础上增加余热回收环节，把排风中的可用热量回补到进风端，帮助客户在保证干燥效果的同时降低整体能耗。</p>
+          <p class="price">参考价：面议 · 需现场评估</p>
+        </article>
+        <article class="card" data-cat="clean" data-keyword="低温 干燥 敏感 物料 久干三区三区">
+          <span class="tag">低温干燥</span>
+          <h3>久干三区三区低温干燥处理设备</h3>
+          <p>面向热敏性物料，通过低温与低风速组合，减少干燥过程中的品质损失，兼顾处理效率与物料外观、成分的稳定。</p>
+          <p class="price">参考价：面议 · 支持打样</p>
+        </article>
+        <article class="card" data-cat="storage" data-keyword="智能 监测 远程 运维 久干三区三区">
+          <span class="tag">智能监测</span>
+          <h3>久干三区三区远程监测与运维套件</h3>
+          <p>为干燥系统增加温湿度采集与运行状态记录能力，异常数据实时提醒，帮助运维人员提前发现趋势性问题，减少突发停机。</p>
+          <p class="price">参考价：面议 · 可分阶段部署</p>
+        </article>
+      </div>
+      <p class="empty-tip" id="emptyTip" hidden>未找到匹配的久干三区三区产品，请尝试更换关键词或切换分类。</p>
+    </div>
+  </section>
+
+  <!-- ADVANTAGE -->
+  <section id="advantage">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">为什么选择我们</span>
+        <h2>久干三区三区<span>值得信赖的四个理由</span></h2>
+        <p>客户在选择干燥方案时，最关心的往往是参数是否真实、交付是否准时、出问题是否有人管。久干三区三区把这三件事变成了可追踪的流程。</p>
+      </div>
+      <div class="grid-2">
+        <article class="card">
+          <h3>参数可验证，方案不夸大</h3>
+          <p>久干三区三区在方案阶段即明确温湿度区间、风量与能耗边界，并在调试阶段逐项核对。客户拿到的不只是一组漂亮的宣传数字，而是一套能复现、能验收的运行基准。</p>
+        </article>
+        <article class="card">
+          <h3>交付节奏透明，节点清晰</h3>
+          <p>从勘察到调试，久干三区三区把项目拆分为可确认的阶段，每个阶段输出对应文档与现场记录。对于赶工期、赶产线的客户，这种透明节奏意味着更少的不确定性。</p>
+        </article>
+        <article class="card">
+          <h3>设备耐用，运维负担可控</h3>
+          <p>结构件选材与管路布局充分考虑长期运行的维护便利性，滤网更换、部件检修都有明确周期与操作指引。久干三区三区希望客户把精力放在生产上，而不是频繁应对设备问题。</p>
+        </article>
+        <article class="card">
+          <h3>服务持续，不止于交付</h3>
+          <p>设备投用后，久干三区三区保持定期回访与参数复核，结合季节与产线变化给出调整建议。干燥系统的表现会随工况变化，持续跟进才能让效果稳定输出。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- NEWS -->
+  <section id="news" class="alt">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">行业资讯</span>
+        <h2>久干三区三区<span>观察与动态</span></h2>
+        <p>围绕干燥技术、能耗管理与现场实践，记录久干三区三区一线工程师的思考与项目进展。</p>
+      </div>
+
+      <article class="media-item">
+        <img src="https://images.unsplash.com/photo-1565043666747-69f6646db940?auto=format&fit=crop&w=600&q=70" alt="久干三区三区工程师在现场复核干燥系统温湿度参数" loading="lazy">
+        <div>
+          <span class="date">2026-11-26</span>
+          <h3>干燥系统调试为何要先测气流再调温度</h3>
+          <p>不少现场把温度作为唯一抓手，却忽略了气流组织对均匀性的影响。久干三区三区在调试阶段通常先完成风量与流向的核对，再进入温湿度精调，这样能明显减少反复返工。</p>
+        </div>
+      </article>
+
+      <article class="media-item">
+        <img src="https://images.unsplash.com/photo-1504307651254-35680f356dfd?auto=format&fit=crop&w=600&q=70" alt="久干三区三区仓储除湿设备在库房通道中的安装效果" loading="lazy">
+        <div>
+          <span class="date">2026-10-18</span>
+          <h3>仓储防潮：别让湿度反弹吃掉你的节能收益</h3>
+          <p>低湿目标并非越低越好。过低的设定会让除湿机组长期满负荷运行，反而推高能耗。久干三区三区建议结合物料特性设定合理下限，并配合门禁与通风管理，把湿度控制在稳定区间。</p>
+        </div>
+      </article>
+
+      <article class="media-item">
+        <img src="https://images.unsplash.com/photo-1581093588401-fbb62a02f120?auto=format&fit=crop&w=600&q=70" alt="久干三区三区余热回收干燥单元安装在产线旁" loading="lazy">
+        <div>
+          <span class="date">2026-09-09</span>
+          <h3>余热回收改造：老产线还能有多少节能空间</h3>
+          <p>对既有干燥系统做节能改造，关键不在于堆设备，而在于识别可回收的热量与稳定的用热时段。久干三区三区通过现场数据采集评估可行区间，再给出分步实施建议，控制改造成本与停产影响。</p>
+        </div>
+      </article>
+
+      <div class="actions-row">
+        <button class="pill-btn like" data-id="news" type="button">👍 有用 <b>96</b></button>
+        <button class="pill-btn fav" data-id="news" type="button">☆ 收藏</button>
+        <button class="pill-btn share" type="button">📤 分享提示</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">常见问题</span>
+        <h2>关于久干三区三区的<span>高频疑问</span></h2>
+        <p>以下是客户在选型与使用过程中最常提到的问题，点击展开查看详细说明。</p>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">久干三区三区如何为客户做选型建议？<span class="ic">＋</span></button>
+        <div class="faq-a"><p>选型从现场条件开始：我们会先了解空间体积、工艺所需的温湿度区间、物料特性与运行时段，再据此计算负荷并给出设备规格建议。对于边界条件不明确的客户，久干三区三区可安排一次现场勘察或数据采集，避免仅凭经验估算导致配置偏差。</p></div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">干燥系统投用后，日常维护要做哪些事？<span class="ic">＋</span></button>
+        <div class="faq-a"><p>基础维护集中在滤网清洁、冷凝水排放、传感器校准与换热表面检查四类。久干三区三区会随设备提供维护手册与建议周期，并对运维人员做一次操作培训，确保常见问题能在现场快速处理。</p></div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">久干三区三区是否支持旧设备改造？<span class="ic">＋</span></button>
+        <div class="faq-a"><p>支持。我们会在现场评估现有机组的换热能力、风路余量与控制系统状态，判断是局部升级还是整体替换更经济。改造方案通常分阶段实施，尽量减少对产线正常运行的干扰。</p></div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">项目交付周期大概需要多久？<span class="ic">＋</span></button>
+        <div class="faq-a"><p>周期取决于设备规格、定制程度与现场安装条件。常规标准配置项目从确认方案到调试完成可在数周内推进；涉及定制结构与复杂管路的项目会相应延长，久干三区三区会在合同前给出明确的节点计划。</p></div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">设备运行中出现异常，如何联系技术支持？<span class="ic">＋</span></button>
+        <div class="faq-a"><p>可通过官网留下的联系通道提交问题描述与运行参数，久干三区三区技术团队会在 24 小时内响应。简单故障可远程指导处理；影响生产的问题会优先安排工程师到场排查。</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section id="contact">
+    <div class="wrap">
+      <div class="cta">
+        <div>
+          <h2>让久干三区三区为你的干燥方案把关</h2>
+          <p>留下联系方式，久干三区三区技术顾问将结合你的现场条件，提供选型建议与初步参数方案。我们更看重一次做对，而不是反复试错。</p>
+        </div>
+        <form class="inline-form" id="contactForm">
+          <input type="text" name="company" placeholder="公司或单位名称" aria-label="公司或单位名称" required>
+          <input type="tel" name="phone" placeholder="联系电话" aria-label="联系电话" required>
+          <button class="btn btn-primary" type="submit">提交咨询</button>
+          <p class="form-note">提交后久干三区三区顾问将在工作日尽快联系你，信息仅用于方案沟通。</p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h4>久干三区三区</h4>
+        <p style="font-size:.92rem">久干三区三区专注稳定干燥方案的工程化落地，围绕恒温、控湿与洁净三条主线，为工业车间、精密环境与仓储场景提供可持续的运行保障。</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="#about">品牌简介</a></li>
+          <li><a href="#products">产品矩阵</a></li>
+          <li><a href="#news">行业资讯</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>服务方向</h4>
+        <ul>
+          <li><a href="#products">工业干燥</a></li>
+          <li><a href="#products">洁净控湿</a></li>
+          <li><a href="#products">仓储保鲜</a></li>
+          <li><a href="#products">节能改造</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系我们</h4>
+        <ul>
+          <li>咨询热线：400-000-0000</li>
+          <li>邮箱：service@jiugan.example</li>
+          <li>服务时间：周一至周六 9:00-18:00</li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 久干三区三区 版权所有</span>
+      <span>久干三区三区 · 干燥解决方案与服务</span>
+    </div>
+  </div>
+</footer>
+
+<div class="float-actions">
+  <button class="fab" id="toTop" type="button" title="回到顶部" aria-label="回到顶部">↑</button>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var navToggle=document.getElementById('navToggle');
+  var nav=document.getElementById('mainNav');
+  navToggle.addEventListener('click',function(){
+    var open=nav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded',open?'true':'false');
+  });
+  nav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click',function(){
+      nav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    });
+  });
+
+  /* Toast */
+  var toast=document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('show');},2000);
+  }
+
+  /* 产品筛选 + 搜索 */
+  var cards=Array.prototype.slice.call(document.querySelectorAll('#productGrid .card'));
+  var filterBtns=document.querySelectorAll('.filter-btn');
+  var searchInput=document.getElementById('productSearch');
+  var emptyTip=document.getElementById('emptyTip');
+  var currentCat='all';
+
+  function applyFilter(){
+    var kw=(searchInput.value||'').trim().toLowerCase();
+    var visible=0;
+    cards.forEach(function(card){
+      var catOk=currentCat==='all'||card.dataset.cat===currentCat;
+      var textOk=!kw||card.textContent.toLowerCase().indexOf(kw)>-1||(card.dataset.keyword||'').toLowerCase().indexOf(kw)>-1;
+      var show=catOk&&textOk;
+      card.style.display=show?'':'none';
+      if(show)visible++;
+    });
+    emptyTip.hidden=visible>0;
+  }
+  filterBtns.forEach(function(btn){
+    btn.addEventListener('click',function(){
+      filterBtns.forEach(function(b){b.classList.remove('active');});
+      btn.classList.add('active');
+      currentCat=btn.dataset.cat;
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input',applyFilter);
+
+  /* FAQ 展开折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q=item.querySelector('.faq-q');
+    q.addEventListener('click',function(){
+      var open=item.classList.toggle('open');
+      q.setAttribute('aria-expanded',open?'true':'false');
+    });
+  });
+
+  /* 点赞 / 收藏 / 复制 / 分享 */
+  document.querySelectorAll('.pill-btn.like').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var num=btn.querySelector('b');
+      var count=parseInt(num.textContent,10);
+      if(btn.classList.contains('on')){
+        btn.classList.remove('on');
+        num.textContent=count-1;
+      }else{
+        btn.classList.add('on');
+        num.textContent=count+1;
+        showToast('已标记为有用，感谢反馈');
+      }
+    });
+  });
+
+  document.querySelectorAll('.pill-btn.fav').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var on=btn.classList.toggle('on');
+      btn.innerHTML=on?'★ 已收藏':'☆ 收藏';
+      showToast(on?'已加入收藏':'已取消收藏');
+    });
+  });
+
+  document.querySelectorAll('.pill-btn.copy').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var url=location.href.split('#')[0]+'#'+(btn.dataset.target||'');
+      var done=function(){showToast('链接已复制到剪贴板');};
+      if(navigator.clipboard&&navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(done).catch(function(){fallbackCopy(url,done);});
+      }else{
+        fallbackCopy(url,done);
+      }
+    });
+  });
+
+  function fallbackCopy(text,cb){
+    var ta=document.createElement('textarea');
+    ta.value=text;ta.style.position='fixed';ta.style.opacity='0';
+    document.body.appendChild(ta);ta.select();
+    try{document.execCommand('copy');cb();}catch(e){showToast('复制失败，请手动复制');}
+    document.body.removeChild(ta);
+  }
+
+  document.querySelectorAll('.pill-btn.share').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      showToast('已生成分享提示，可转发给同事查看');
+    });
+  });
+
+  /* 联系表单 */
+  var form=document.getElementById('contactForm');
+  form.addEventListener('submit',function(e){
+    e.preventDefault();
+    showToast('咨询已提交，久干三区三区顾问将尽快联系你');
+    form.reset();
+  });
+
+  /* 回到顶部 */
+  document.getElementById('toTop').addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+
+  /* 导航高亮 */
+  var sections=document.querySelectorAll('main section[id]');
+  var navLinks=document.querySelectorAll('.nav a');
+  if('IntersectionObserver' in window){
+    var io=new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          navLinks.forEach(function(a){
+            a.classList.toggle('active',a.getAttribute('href')==='#'+en.target.id);
+          });
+        }
+      });
+    },{rootMargin:'-45% 0px -50% 0px'});
+    sections.forEach(function(s){io.observe(s);});
+  }
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Organization",
+  "name":"久干三区三区",
+  "alternateName":"久干三区三区干燥解决方案",
+  "url":"https://www.jiugan-sansan.example/",
+  "description":"久干三区三区品牌官网，提供久干三区三区产品选型、价格行情、技术参数与在线咨询，专注稳定干燥方案，服务全国客户。",
+  "areaServed":"CN",
+  "contactPoint":{
+    "@type":"ContactPoint",
+    "telephone":"400-000-0000",
+    "contactType":"customer service",
+    "availableLanguage":"zh-CN"
+  },
+  "makesOffer":[
+    {"@type":"Offer","itemOffered":{"@type":"Product","name":"久干三区三区标准工业干燥机组"}},
+    {"@type":"Offer","itemOffered":{"@type":"Product","name":"久干三区三区精密洁净控湿系统"}},
+    {"@type":"Offer","itemOffered":{"@type":"Product","name":"久干三区三区仓储防潮除湿一体机"}}
+  ]
+}
+</script>
+
+</body>
+    </html>
